@@ -5,6 +5,7 @@ __pycache__/
 .env.*
 !.env.example
 data/
+!reconx/data/
 .pytest_cache/
 dist/
 build/
