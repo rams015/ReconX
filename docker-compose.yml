@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      RECONX_ENV: prod
+      RECONX_DATABASE_URL: sqlite:////app/data/reconx.db
+    volumes:
+      - reconx_data:/app/data
+
+volumes:
+  reconx_data:
